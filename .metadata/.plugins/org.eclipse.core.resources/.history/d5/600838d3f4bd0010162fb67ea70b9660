@@ -1,0 +1,13 @@
+package day3;
+
+public class Main {
+
+	public static void main(String[] args) {
+		StringBuilder s=new StringBuilder("aaaabbbbccbrtyuqa");
+		char tar='a';
+		int count=0;
+		
+
+	}
+
+}

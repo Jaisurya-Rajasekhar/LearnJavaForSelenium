@@ -1,0 +1,16 @@
+package day3;
+
+public class Main {
+
+	public static void main(String[] args) {
+		StringBuilder s=new StringBuilder("aaaabbbbccbrtyuqa");
+		char tar='a';
+		int count=0;
+		
+		String a="welcome";
+		String con=a.concat("to Java");
+		System.out.println(con);
+
+	}
+
+}

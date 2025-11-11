@@ -1,0 +1,29 @@
+package day3;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		
+		//declaration
+//		String a="hai";
+//		String z=new String("welcome");
+
+		//String methods
+		//length
+		String a="hello World!";
+		String b="Welcome to Java";
+		String c="Lets play with selenium!!";
+//		System.out.println(a.length());
+		//concat
+//		System.out.println(a.concat(b).concat(c));
+		
+		//trim()
+		String d="    welcome   ";
+		System.out.println(d.trim());
+		
+		
+		
+	}
+
+}
